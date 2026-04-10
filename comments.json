@@ -1,0 +1,186 @@
+{
+  "posts": [
+    {
+      "header": {
+        "author": "Eric Price",
+        "role": "Former Principal",
+        "place": "UT, TX",
+        "time": "2 hours ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["Utah Educators", "History", "8th Grade"],
+      "content": {
+        "body": "What are the most effective strategies for student engagement during the last period of the day?"
+      },
+      "response": {
+        "text": "Response for Eric..."
+      },
+      "comments": [
+        {
+          "text": "I find that movement-based activities work best for that afternoon slump.",
+          "commenter": {
+            "name": "John Doe",
+            "role": "Admin"
+          }
+        }
+      ]
+    },
+    {
+      "header": {
+        "author": "Sarah Miller",
+        "role": "Teacher",
+        "place": "CA, USA",
+        "time": "5 hours ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["Pedagogy", "Engagement", "Secondary Ed"],
+      "content": {
+        "body": "Looking for better ways to engage students in class using gamified elements."
+      },
+      "response": {
+        "text": "Thoughts for Sarah..."
+      },
+      "comments": [
+        {
+          "text": "Try interactive activities and group work.",
+          "commenter": {
+            "name": "Jane Smith",
+            "role": "Mentor"
+          }
+        },
+        {
+          "text": "Gamifying lessons can help keep attention.",
+          "commenter": {
+            "name": "Alex Johnson",
+            "role": "Admin"
+          }
+        }
+      ]
+    },
+    {
+      "header": {
+        "author": "Michael Brown",
+        "role": "Instructional Designer",
+        "place": "NY, USA",
+        "time": "1 day ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["EdTech", "UI/UX", "Dashboard"],
+      "content": {
+        "body": "Feedback needed on the new student dashboard UI. Does it feel intuitive for 6th graders?"
+      },
+      "response": {
+        "text": "Design thoughts..."
+      },
+      "comments": [
+        {
+          "text": "The layout is clean, but consider increasing contrast for accessibility.",
+          "commenter": {
+            "name": "Daniel Harris",
+            "role": "UX Specialist"
+          }
+        }
+      ]
+    },
+    {
+      "header": {
+        "author": "Olivia White",
+        "role": "Administrator",
+        "place": "TX, USA",
+        "time": "3 days ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["Admin Life", "Planning", "Systems"],
+      "content": {
+        "body": "Planning system improvements for the next semester sprint. Any feedback on scheduling tools?"
+      },
+      "response": {
+        "text": "Planning thoughts..."
+      },
+      "comments": [
+        {
+          "text": "Focus on fixing synchronization bugs before adding new features.",
+          "commenter": {
+            "name": "Chris Green",
+            "role": "Engineer"
+          }
+        }
+      ]
+    },
+    {
+      "header": {
+        "author": "Daniel Harris",
+        "role": "EdTech Engineer",
+        "place": "FL, USA",
+        "time": "6 hours ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["Optimization", "Dev", "Speed"],
+      "content": {
+        "body": "How can we optimize site performance for schools with low-bandwidth internet?"
+      },
+      "response": {
+        "text": "Optimization ideas..."
+      },
+      "comments": [
+        {
+          "text": "Lazy loading images and minifying JS files will help significantly.",
+          "commenter": {
+            "name": "Sophia Martinez",
+            "role": "Dev"
+          }
+        }
+      ]
+    },
+    {
+      "header": {
+        "author": "Emma Thomas",
+        "role": "Data Analyst",
+        "place": "WA, USA",
+        "time": "10 hours ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["Analytics", "Engagement", "Trends"],
+      "content": {
+        "body": "Current trends show a drop-off in user engagement on Friday afternoons. Ideas?"
+      },
+      "response": {
+        "text": "Engagement ideas..."
+      },
+      "comments": [
+        {
+          "text": "Push notifications could help bring users back for weekend review.",
+          "commenter": {
+            "name": "Noah Anderson",
+            "role": "Marketing"
+          }
+        }
+      ]
+    },
+    {
+      "header": {
+        "author": "James Taylor",
+        "role": "Curriculum Writer",
+        "place": "OR, USA",
+        "time": "2 days ago",
+        "profile_picture": "css/images/icon.png"
+      },
+      "tags": ["Documentation", "Curriculum", "Editing"],
+      "content": {
+        "body": "Final edits on the new History documentation are complete!"
+      },
+      "response": {
+        "text": "Doc feedback..."
+      },
+      "comments": [
+        {
+          "text": "Make sure formatting is consistent across all chapters.",
+          "commenter": {
+            "name": "Ava Robinson",
+            "role": "Editor"
+          }
+        }
+      ]
+    }
+  ]
+}
